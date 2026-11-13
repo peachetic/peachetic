@@ -15,11 +15,11 @@
   <p align="center"><a href="https://peache.atabook.org">新book</a></p>
     </p>
 
-  <p align="center"><a href="https://peachetic.straw.page">straw</a></p>
+  <p align="center"><a href="https://𝗅𝗂𝗇𝗄 𝗈𝗋 𝗐𝗁𝖺𝗍𝖾𝗏𝖺">straw</a></p>
     </p>
 
 <p align="center">
-$\textcolor{#DF674F}{𝖱𝖾𝖺𝖽}$ $\textcolor{#F2CDC5}{𝗌𝗍𝗋𝖺𝗐𝗉}$ $\textcolor{#DCE6E7}{𝖻𝖾𝖿𝗈}$ $\textcolor{#F2CDC5}{𝗎}$ $\textcolor{#DF674F}{𝗂𝗇𝗍!}$
+$\textcolor{#DF674F}{𝖲𝗍𝗋𝖺𝗐𝗉𝖺𝗀𝖾}$ $\textcolor{#F2CDC5}{𝗂𝗌}$ $\textcolor{#DCE6E7}{𝖺}$ $\textcolor{#F2CDC5}{𝗐𝗂𝗉}$ $\textcolor{#DF674F}{𝖺𝗍𝗆!}$
 </p>
 
 
