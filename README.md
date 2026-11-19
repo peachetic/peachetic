@@ -19,7 +19,7 @@
     </p>
 
 <p align="center">
-$\textcolor{#DF674F}{𝖱𝖾𝖺𝖽}$ $\textcolor{#F2CDC5}{𝗌𝗍𝗋𝖺𝗐𝗉𝖺𝗀𝖾}$ $\textcolor{#DCE6E7}{𝖻𝖾𝖿𝗈}$ $\textcolor{#F2CDC5}{𝗂𝗇𝗍𝖾𝗋𝖺𝖼𝗍𝗂𝗇𝗀}$ $\textcolor{#DF674F}{𝗉𝗅𝗌^_^}$
+$\textcolor{#DF674F}{𝖬𝖺𝗄𝖾}$ $\textcolor{#F2CDC5}{𝗌𝗎𝗋𝖾}$ $\textcolor{#DCE6E7}{𝗍𝗈}$ $\textcolor{#F2CDC5}{𝗋𝖾𝖺𝖽}$ $\textcolor{#DF674F}{𝗌𝗍𝗋𝖺𝗐𝗉𝖺𝗀𝖾 ! ! !}$
 </p>
 
 
