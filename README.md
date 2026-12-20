@@ -17,7 +17,7 @@ $\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\te
 
 <div align="center">
 <details>
-  <summary>Friends!</summary>
+  <summary>𝗟𝗼𝘃𝗲𝗹𝘆 𝗳𝗿𝗶𝗲𝗻𝗱𝘀!</summary>
 
   <a href="https://github.com/GrumpyShad">𝗔𝘄𝗲𝘀𝗼𝗺𝗲 𝘁𝘄𝗶𝗻 . 𝗠𝗲𝗲𝗺𝗶</a><br>
   <a href="https://github.com/dollypawsz">𝗫𝗶𝗼</a><br>
@@ -27,6 +27,17 @@ $\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\te
   <a href="https://github.com/denguemon">𝗝𝗮𝗰𝗸𝗶𝗲</a><br>
   <a href="https://github.com/forgottenfeelings">𝗠𝗶𝗼</a><br>
   <a href="https://githun.com/THEHELLWEMADE">𝗧𝗶𝗺𝗲𝗹𝗲𝘀𝘀</a>
+  </p>
 
-</details>
-</div>
+
+<p align="center">
+$\textcolor{#DF674F}{𝗧𝗵𝗮𝗻𝗸 𝘆𝗼𝘂!}$
+
+<p align="center">
+  <a href="https://github.com/pt-stars">𝗽𝘁-𝘀𝘁𝗮𝗿𝘀</a>
+  &nbsp;
+  <a href="https://github.com/title-town">𝘁𝗶𝘁𝗹𝗲-𝘁𝗼𝘄𝗻</a>
+</p>
+
+<p align="center">
+$\textcolor{#DF674F}{𝗢𝗿𝗶𝗴𝗶𝗻𝗮𝗹𝗹𝘆}$ $\textcolor{#DF674F}{𝗸𝗻𝗼𝘄𝗻}$ $\textcolor{#DF674F}{𝗮𝘀}$
