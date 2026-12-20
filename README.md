@@ -13,7 +13,7 @@
 
 
 <p align="center">
-$\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\textcolor{#DCE6E7}{𝗘𝗿𝗲𝗲}$ $\textcolor{#F2CDC5}{𝗽𝗿𝗲𝘁𝘁𝘆}$ $\textcolor{#DF674F}{𝗽𝗹𝗲𝗮𝘀𝗲!!!}$
+$\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\textcolor{#DCE6E7}{𝘁𝗿𝗲𝗲}$ $\textcolor{#F2CDC5}{𝗽𝗿𝗲𝘁𝘁𝘆}$ $\textcolor{#DF674F}{𝗽𝗹𝗲𝗮𝘀𝗲!!!}$
 </p>
 
 <div align="center">
