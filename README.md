@@ -32,9 +32,6 @@ $\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\te
 
 
 <p align="center">
-$\textcolor{#DF674F}{𝗧𝗵𝗮𝗻𝗸}$ $\textcolor{#F2CDC5}{𝘆𝗼𝘂}$ $\textcolor{#DF674F}{𝘀𝗺}$ $\textcolor{#DF674F}{!!!}$
-
-<p align="center">
   <a href="https://github.com/pt-stars">pt-stars</a>
   &nbsp;
   <a href="https://github.com/title-town">title-town</a>
