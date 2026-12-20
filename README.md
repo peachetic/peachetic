@@ -17,7 +17,7 @@ $\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\te
 
 <div align="center">
 <details>
-  <summary>𝗟𝗼𝘃𝗲𝗹𝘆 𝗳𝗿𝗶𝗲𝗻𝗱𝘀!</summary>
+  <summary>𝗙𝗿𝗶𝗲𝗻𝗱𝘀</summary>
 
   <a href="https://github.com/GrumpyShad">𝗠𝗲𝗲𝗺𝗶 ♡!!!</a><br>
   <a href="https://github.com/dollypawsz">𝗫𝗶𝗼</a><br>
@@ -32,7 +32,7 @@ $\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\te
 
 
 <p align="center">
-$\textcolor{#DF674F}{𝗧𝗵𝗮𝗻𝗸}$ $\textcolor{#F2CDC5}{𝘆𝗼𝘂}$ $\textcolor{#DF674F}{𝘀𝗺}$
+$\textcolor{#DF674F}{𝗧𝗵𝗮𝗻𝗸}$ $\textcolor{#F2CDC5}{𝘆𝗼𝘂}$ $\textcolor{#DF674F}{𝘀𝗺}$ $\textcolor{#DF674F}{!!!}$
 
 <p align="center">
   <a href="https://github.com/pt-stars">pt-stars</a>
