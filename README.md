@@ -1,15 +1,6 @@
-<div align="center">
-  <img
-    src="https://github.com/user-attachments/assets/c42feb3f-1f71-4ad7-87f8-2daba78708ed"
-    alt="Peachetic banner"
-    width="498"
-    height="280"
-    style="display: block; margin: 0 auto;"
-  />
-</div>
 
 <p align="center">
-  $\textcolor{#DF674F}{𝖨}$ $\textcolor{#DF674F}{𝗃𝗎𝗌𝗍}$ $\textcolor{#DF674F}{𝗀𝗈𝗍𝗍𝖺}$ $\textcolor{#DF674F}{𝗀𝖾𝗍}$ $\textcolor{#F2CDC5}{𝗂𝗍,}$ $\textcolor{#F2CDC5}{𝗐𝖺𝗍𝖼𝗁}$ $\textcolor{#DCE6E7}{𝗆𝖾,}$ $\textcolor{#DCE6E7}{𝗀𝗈,}$ $\textcolor{#F2CDC5}{𝗀𝗈,}$ $\textcolor{#F2CDC5}{𝗀𝗈,}$ $\textcolor{#DF674F}{𝗀𝗈,}$ $\textcolor{#DF674F}{𝗀𝗈,}$ $\textcolor{#DF674F}{𝗀𝗈}$
+  $\textcolor{#DF674F}{𝗛𝗲𝗹𝗹𝗼𝗵𝗲𝘆𝗵𝗶}$ $\textcolor{#DF674F}{𝗿𝗲𝗮𝗱𝗺𝗲'𝘀}$ $\textcolor{#DF674F}{𝗮}$ $\textcolor{#DF674F}{𝘄𝗶𝗽}$ $\textcolor{#F2CDC5}{𝗳𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗻𝗼𝘄}$ $\textcolor{#DCE6E7}{𝘂𝗻𝘁𝗶𝗹}$ $\textcolor{#DCE6E7}{𝗜}$ $\textcolor{#F2CDC5}{𝗴𝗲𝘁}$ $\textcolor{#F2CDC5}{𝘁𝗵𝗲}$ $\textcolor{#DF674F}{𝗺𝗼𝘁𝗶𝘃𝗮𝘁𝗶𝗼𝗻}$ $\textcolor{#DF674F}{𝗢𝗞..}$ $\textcolor{#DF674F}{𝗢𝗞..}$
 </p>
  
   <p align="center"><a href="https://peache.atabook.org">新book</a></p>
@@ -23,7 +14,7 @@
 
 
 <p align="center">
-$\textcolor{#DF674F}{𝖧𝗂𝖺}$ $\textcolor{#F2CDC5}{𝖼𝗈𝗅𝗈𝗋}$ $\textcolor{#DCE6E7}{𝗆𝗒}$ $\textcolor{#F2CDC5}{𝗍𝗋𝖾𝖾}$ $\textcolor{#DF674F}{𝗉𝗅𝗌 ! ! !}$
+$\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\textcolor{#DCE6E7}{𝘁𝗿𝗲𝗲}$ $\textcolor{#F2CDC5}{𝗽𝗿𝗲𝘁𝘁𝘆}$ $\textcolor{#DF674F}{𝗽𝗹𝗲𝗮𝘀𝗲!!!}$
 </p>
 
 
