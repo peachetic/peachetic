@@ -2,14 +2,13 @@
   $\textcolor{#DF674F}{𝗛𝗲𝗹𝗹𝗼𝗵𝗲𝘆𝗵𝗶}$ $\textcolor{#DF674F}{𝗿𝗲𝗮𝗱𝗺𝗲'𝘀}$ $\textcolor{#DF674F}{𝗮}$ $\textcolor{#DF674F}{𝘄𝗶𝗽}$ $\textcolor{#F2CDC5}{𝗳𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗻𝗼𝘄}$ $\textcolor{#DCE6E7}{𝘂𝗻𝗶𝗹}$ $\textcolor{#DCE6E7}{𝗜}$ $\textcolor{#F2CDC5}{𝗴𝗲𝘁}$ $\textcolor{#F2CDC5}{𝘁𝗵𝗲}$ $\textcolor{#DF674F}{𝗺𝗼𝘁𝗶𝘃𝗮𝘁𝗶𝗼𝗻}$ $\textcolor{#DF674F}{𝗢𝗞..}$ $\textcolor{#DF674F}{𝗢𝗞..}$
 </p>
  
-  <p align="center"><a href="https://peache.atabook.org">新book</a></p>
-    </p>
-
-  <p align="center"><a href="https://peachetic.straw.page">straw</a></p>
-    </p>
-
-<p align="center"><a href="https://colormytree.me/2026/01M93ZYD0626MS462NDH5RBB6P">tree</a></p>
-                    </p>
+  <p align="center">
+  <a href="https://peache.atabook.org">新book</a>
+  &nbsp;&nbsp;
+  <a href="https://peachetic.straw.page">straw</a>
+  &nbsp;&nbsp;
+  <a href="https://colormytree.me/2026/01M93ZYD0626MS462NDH5RBB6P">tree</a>
+</p>
 
 
 <p align="center">
