@@ -19,17 +19,18 @@ $\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\te
 <details>
   <summary>𝗙𝗿𝗶𝗲𝗻𝗱𝘀</summary>
 
-  <a href="https://github.com/GrumpyShad">𝗠𝗲𝗲𝗺𝗶 ♡!!!</a><br>
-  <a href="https://github.com/dollypawsz">𝗫𝗶𝗼</a><br>
-  <a href="https://github.com/pupmikaw">𝗠𝗶𝗸𝗮</a><br>
-  <a href="https://github.com/glitchduos">𝗔𝘂𝗯𝗿𝗲𝗲</a><br>
-  <a href="https://github.com/loviele">𝗩𝗶𝗲𝗹</a><br>
-  <a href="https://github.com/denguemon">𝗝𝗮𝗰𝗸𝗶𝗲</a><br>
-  <a href="https://github.com/forgottenfeelings">𝗠𝗶𝗼</a><br>
-  <a href="https://github.com/THEHELLWEMADE">𝗦𝘂𝗴𝗮𝗿</a>
-  
-  $\textcolor{#DF674F}{𝗠𝗼𝗿𝗲!}$
+  <p align="center">
+    <a href="https://github.com/GrumpyShad"> < 𝗠𝗲𝗲𝗺𝗶 3 </a>&nbsp;&nbsp;
+    <a href="https://github.com/dollypawsz">𝗫𝗶𝗼</a>&nbsp;&nbsp;
+    <a href="https://github.com/pupmikaw">𝗠𝗶𝗸𝗮</a>&nbsp;&nbsp;
+    <a href="https://github.com/glitchduos">𝗔𝘂𝗯𝗿𝗲𝗲</a><br>
+    <a href="https://github.com/loviele">𝗩𝗶𝗲𝗹</a>&nbsp;&nbsp;
+    <a href="https://github.com/denguemon">𝗝𝗮𝗰𝗸𝗶𝗲</a>&nbsp;&nbsp;
+    <a href="https://github.com/forgottenfeelings">𝗠𝗶𝗼</a>&nbsp;&nbsp;
+    <a href="https://github.com/THEHELLWEMADE">𝗦𝘂𝗴𝗮𝗿</a>
+  </p>
 
+  $\textcolor{#DF674F}{𝗠𝗼𝗿𝗲!}$
 </details>
 </div>
 
