@@ -38,5 +38,5 @@ $\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\te
 </p>
 
 <p align="center">
-$\textcolor{#DF674F}{𝗢𝗿𝗶𝗴𝗶𝗻𝗮𝗹𝗹𝘆}$ $\textcolor{#F2CDC5}{𝗸𝗻𝗼𝘄𝗻}$ $\textcolor{#DCE6E7}{𝗮𝘀}$ $\textcolor{#F2CDC5}{𝗖𝗹𝗼𝘄𝗻𝗣𝗶𝗲𝗿𝗰𝗲3}$ $\textcolor{#DF674F}{(.՞ ❛ ֊ ❛՞)}$
+$\textcolor{#DF674F}{𝗢𝗿𝗶𝗴𝗶𝗻𝗮𝗹𝗹𝘆}$ $\textcolor{#F2CDC5}{𝗸𝗻𝗼𝘄𝗻}$ $\textcolor{#DCE6E7}{𝗮𝘀}$ $\textcolor{#F2CDC5}{𝗖𝗹𝗼𝘄𝗻𝗣𝗶𝗲𝗿𝗰𝗲3}$ $\textcolor{#DF674F}{𝗼𝘂𝘂𝘆𝗮}$
 
