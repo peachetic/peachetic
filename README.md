@@ -27,7 +27,7 @@ $\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\te
     <a href="https://github.com/loviele">𝗩𝗶𝗲𝗹</a>&nbsp;&nbsp;
     <a href="https://github.com/denguemon">𝗝𝗮𝗰𝗸𝗶𝗲</a>&nbsp;&nbsp;
     <a href="https://github.com/forgottenfeelings">𝗠𝗶𝗼</a>&nbsp;&nbsp;
-    <a href="https://github.com/THEHELLWEMADE">𝗦𝘂𝗴𝗮𝗿</a>
+    
   </p>
 
   $\textcolor{#DF674F}{𝗠𝗼𝗿𝗲}$
