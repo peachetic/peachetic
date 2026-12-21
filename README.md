@@ -30,12 +30,15 @@ $\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\te
     <a href="https://github.com/THEHELLWEMADE">𝗦𝘂𝗴𝗮𝗿</a>
   </p>
 
-  $\textcolor{#DF674F}{𝗠𝗼𝗿𝗲!}$
+  $\textcolor{#DF674F}{𝗠𝗼𝗿𝗲}$
+$\textcolor{#F2CDC5}{𝗴𝗿𝗲𝗲𝗻}$
+$\textcolor{#DF674F}{𝗻𝗮𝗺𝗲𝘀}$
   
   $\textcolor{#DF674F}{𝗜}$
-  $\textcolor{#DF674F}{𝗹𝗼𝘃𝗲}$
-  $\textcolor{#F2CDC5}{𝘆𝗼𝘂}$
-  $\textcolor{#DF674F}{𝗮𝗹𝗹}$
+  $\textcolor{#F2CDC5}{𝗹𝗼𝘃𝗲}$
+  $\textcolor{#DCE6E7}{𝘆𝗼𝘂}$
+  $\textcolor{#F2CDC5}{𝗮𝗹𝗹}$
+  $\textcolor{#DF674F}{!!!}$
 </details>
 </div>
 
