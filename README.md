@@ -31,6 +31,11 @@ $\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\te
   </p>
 
   $\textcolor{#DF674F}{𝗠𝗼𝗿𝗲!}$
+  
+  $\textcolor{#DF674F}{𝗜}$
+  $\textcolor{#DF674F}{𝗹𝗼𝘃𝗲}$
+  $\textcolor{#F2CDC5}{𝘆𝗼𝘂}$
+  $\textcolor{#DF674F}{𝗮𝗹𝗹}$
 </details>
 </div>
 
