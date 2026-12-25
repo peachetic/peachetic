@@ -57,5 +57,5 @@ $\textcolor{#DF674F}{𝗢𝗿𝗶𝗴𝗶𝗻𝗮𝗹𝗹𝘆}$ $\textcolor{#F2C
 </p>
 
 <p align="center">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31y6axqhi55kx426w6zwwkzxrznq&cover_image=true&theme=novatorem" />
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31y6axqhi55kx426w6zwwkzxrznq&cover_image=true&theme=novatorem&bar_color=DCE6E7&bar_color_cover=false" />
 </p>
