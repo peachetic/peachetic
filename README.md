@@ -55,3 +55,7 @@ $\textcolor{#DF674F}{𝗢𝗿𝗶𝗴𝗶𝗻𝗮𝗹𝗹𝘆}$ $\textcolor{#F2C
 <p align="center">
   $\textcolor{#DF674F}{𝗨𝘀𝘂𝗮𝗹𝗹𝘆}$ $\textcolor{#DF674F}{𝗮𝘁}$ $\textcolor{#DF674F}{𝗝𝗷𝗸}$ $\textcolor{#DF674F}{ /}$ $\textcolor{#F2CDC5}{𝗸𝗻𝘆}$ $\textcolor{#F2CDC5}{ /}$ $\textcolor{#DCE6E7}{𝘀𝘁𝗵}$ $\textcolor{#DCE6E7}{ /}$ $\textcolor{#DCE6E7}{𝗺𝗰}$ $\textcolor{#DCE6E7}{𝘇𝗼𝗻𝗲𝘀}$ $\textcolor{#F2CDC5}{𝗼𝗿}$ $\textcolor{#F2CDC5}{𝘄𝗵𝗲𝗿𝗲𝘃𝗲𝗿'𝘀}$ $\textcolor{#DF674F}{𝗺𝘆}$ $\textcolor{#DF674F}{𝗳𝗿𝗶𝗲𝗻𝗱𝘀}$ $\textcolor{#DF674F}{𝗮𝘁}$
 </p>
+
+<p align="center">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31y6axqhi55kx426w6zwwkzxrznq&cover_image=true&theme=novatorem" />
+</p>
