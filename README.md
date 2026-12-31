@@ -18,7 +18,7 @@ $\textcolor{#DF674F}{𝗦𝗶𝗴𝗻}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\textco
   <summary>𝗙𝗿𝗶𝗲𝗻𝗱𝘀</summary>
 
   <p align="center">
-    <a href="https://github.com/GrumpyShad">  𝗠𝗶 𝗮𝘄𝗲𝘀𝗺 𝘁𝘄𝗶𝗻 </a>&nbsp;&nbsp;
+    <a href="https://github.com/GrumpyShad"> < 𝗠𝗲𝗲𝗺𝗶 3 </a>&nbsp;&nbsp;
     <a href="https://github.com/dollypawsz">𝗫𝗶𝗼</a>&nbsp;&nbsp;
     <a href="https://github.com/pupmikaw">𝗠𝗶𝗸𝗮</a>&nbsp;&nbsp;
     <a href="https://github.com/glitchduos">𝗔𝘂𝗯𝗿𝗲𝗲</a><br>
