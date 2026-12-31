@@ -6,13 +6,11 @@
   <a href="https://peache.atabook.org">新book</a>
   &nbsp;&nbsp;
   <a href="https://peachetic.straw.page">straw</a>
-  &nbsp;&nbsp;
-  <a href="https://colormytree.me/2026/01M93ZYD0626MS462NDH5RBB6P">tree</a>
 </p>
 
 
 <p align="center">
-$\textcolor{#DF674F}{𝗖𝗼𝗹𝗼𝗿}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\textcolor{#DCE6E7}{𝘁𝗿𝗲𝗲}$ $\textcolor{#F2CDC5}{ /}$ $\textcolor{#DF674F}{𝗮𝘁𝗮!}$
+$\textcolor{#DF674F}{𝗦𝗶𝗴𝗻}$ $\textcolor{#F2CDC5}{𝗺𝘆}$ $\textcolor{#DCE6E7}{𝘀𝘁𝗿𝗮𝘄}$ $\textcolor{#F2CDC5}{ /}$ $\textcolor{#DF674F}{𝗮𝘁𝗮!}$
 </p>
 
 <div align="center">
